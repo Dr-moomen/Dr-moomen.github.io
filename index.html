@@ -156,7 +156,26 @@
 .publication a:hover {
   text-decoration: underline;
 }
+.publication-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #eef4ff;
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  color: #17365d;
+}
 
+.publication-count strong {
+  font-size: 32px;
+  color: #2563eb;
+}
+
+.publication-count span {
+  font-weight: bold;
+  font-size: 16px;
+  }
   </style>
 </head>
 <body>
@@ -211,6 +230,11 @@
     <section id="publications">
       
 <h2>Selected Publications & Research</h2>
+
+<div class="publication-count">
+  <strong>9</strong>
+  <span>Scientific Publications</span>
+</div>
 
 <div class="publication">
   <h3>Pore Engineering in Carbon Monoliths Through Soft Templating, In Situ Grown Graphene, and Post-Activation for CO2 Capture, H2 Storage, and Electrochemical Capacitor</h3>
