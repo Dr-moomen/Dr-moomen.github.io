@@ -1,19 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Dr. Moomen Marzouki | Academic Website</title>
+
+<meta name="description" content="Dr. Moomen Marzouki - Chemistry, Materials Science, Nanomaterials and Energy Storage Research.">
+
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f6fa;color:#263445}
-header{background:#12345a;color:white;padding:45px 20px;text-align:center}
-main{max-width:850px;margin:30px auto;padding:25px;background:white;border-radius:12px}
-h2{color:#176b87;border-bottom:1px solid #ddd;padding-bottom:8px}
-a{color:#087da5}
-footer{text-align:center;padding:20px;color:#666}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #263445;
+  line-height: 1.7;
+}
+
+header {
+  background: #12345a;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.profile-photo {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  margin-bottom: 18px;
+}
+
+header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #dce8f5;
+  margin: 5px;
+}
+
+nav {
+  background: #0c2745;
+  text-align: center;
+  padding: 14px 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+
+section {
+  background: white;
+  padding: 27px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+  color: #176b87;
+  border-bottom: 2px solid #e5edf3;
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+ul {
+  padding-left: 23px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.publication {
+  border-left: 4px solid #176b87;
+  padding: 10px 15px;
+  margin-bottom: 18px;
+  background: #f7f9fc;
+}
+
+a {
+  color: #087da5;
+}
+
+.profile-links a {
+  display: inline-block;
+  margin: 8px 12px 8px 0;
+  font-weight: bold;
+}
+
+footer {
+  background: #12345a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  margin-top: 35px;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 24px; }
+  nav a { display: inline-block; margin: 5px; }
+  section { padding: 20px; }
+}
 </style>
 </head>
-  
+
+<body>
+
+<header>
+  <img
+    class="profile-photo"
+    src="Meta_AI_photo1508953729568057043_20261128_222541.jpeg"
+    alt="Dr. Moomen Marzouki">
+
+  <h1>Dr. Moomen Marzouki</h1>
+  <p>PhD in Chemistry | Materials Science</p>
+  <p>Nanomaterials and Energy Storage Research</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#publications">Publications</a>
+  <a href="#expertise">Expertise</a>
+  <a href="#profiles">Academic Profiles</a>
+</nav>
+
+<main>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Doctor in Chemistry and researcher in Materials Science,
+    interested in nanomaterials and electrochemical energy storage.
+    My research focuses on advanced materials for supercapacitors,
+    ionic liquid electrolytes and electrochemical applications.
+  </p>
+</section>
+
 <section id="research">
   <h2>Research Interests</h2>
   <ul>
@@ -21,7 +164,7 @@ footer{text-align:center;padding:20px;color:#666}
     <li>Supercapacitors and Electrochemical Energy Storage</li>
     <li>Transition Metal Oxides and Sulfides</li>
     <li>Ionic Liquid Electrolytes</li>
-    <li>Materials Characterization (XRD and SEM)</li>
+    <li>Electrode Materials and Electrochemical Performance</li>
     <li>Structure–Property Relationships</li>
   </ul>
 </section>
@@ -29,74 +172,67 @@ footer{text-align:center;padding:20px;color:#666}
 <section id="publications">
   <h2>Selected Publications</h2>
 
-  <h3>Pore Engineering in Carbon Monoliths</h3>
-  <p>
-    Pore Engineering in Carbon Monoliths Through Soft Templating,
-    In Situ Grown Graphene, and Post-Activation for CO2 Capture,
-    H2 Storage, and Electrochemical Capacitor.
-  </p>
+  <div class="publication">
+    <h3>Pore Engineering in Carbon Monoliths</h3>
+    <p>
+      Pore Engineering in Carbon Monoliths Through Soft Templating,
+      In Situ Grown Graphene, and Post-Activation for CO2 Capture,
+      H2 Storage, and Electrochemical Capacitor.
+    </p>
+  </div>
 
-  <h3>Supercapacitors Based on Co3O4 Nanomaterials</h3>
+  <div class="publication">
+    <h3>Supercapacitors Based on Co3O4 Nanomaterials</h3>
+    <p>
+      Research on ionic liquid electrolytes and cobalt oxide-based
+      nanomaterials for electrochemical energy storage applications.
+    </p>
+  </div>
+
   <p>
-    Research on ionic liquid electrolytes and cobalt oxide-based
-    nanomaterials for electrochemical energy storage applications.
+    Explore my scientific publications through my
+    <a href="https://scholar.google.com/scholar?q=moomen+marzouki"
+       target="_blank">Google Scholar profile</a>.
   </p>
+</section>
+
+<section id="expertise">
+  <h2>Scientific Expertise</h2>
+  <ul>
+    <li>X-ray Diffraction (XRD)</li>
+    <li>Scanning Electron Microscopy (SEM)</li>
+    <li>Structural and Microstructural Characterization</li>
+    <li>Physicochemical Analysis of Advanced Materials</li>
+    <li>Materials Analysis and Data Interpretation</li>
+  </ul>
 </section>
 
 <section id="profiles">
   <h2>Academic Profiles</h2>
-<p>
-  <strong>ORCID:</strong>
-  <a href="https://orcid.org/0000-0002-6040-4395" target="_blank">
-    0000-0002-6040-4395
-  </a>
-</p>
-  <p>
-    <a href="https://scholar.google.com/scholar?hl=fr&as_sdt=0,5&q=moomen+marzouki"
-       target="_blank">
-       Google Scholar
-    </a>
-  </p>
+  <div class="profile-links">
+    <a href="https://orcid.org/0000-0002-6040-4395"
+       target="_blank">ORCID Profile</a>
 
+    <a href="https://scholar.google.com/scholar?q=moomen+marzouki"
+       target="_blank">Google Scholar</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Scientific Collaboration</h2>
   <p>
-    <a href="https://orcid.org/"
-       target="_blank">
-       ORCID
-    </a>
+    Open to scientific cooperation and research collaboration
+    in nanomaterials, supercapacitors and electrochemical
+    energy storage devices.
   </p>
 </section>
 
-<body>
-<img src="Meta_AI_photo1508953729568057043_20261128_222541.jpeg" alt="Dr. Moomen Marzouki" style="width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin:20px auto;">
-<header>
-<h1>Dr. Moomen Marzouki</h1>
-https://www.gravatar.com/avatar/b7cec75a2c2f1a08d7ec4b34259348e1?s=200
-<p>PhD in Chemistry | Materials Science</p>
-<p>Nanomaterials and Energy Storage Research</p>
-</header>
-<main>
-<h2>About Me</h2>
-<p>Doctor in Chemistry, interested in materials science, nanomaterials and electrochemical energy storage.</p>
-
-<h2>Research Interests</h2>
-<ul>
-<li>Supercapacitors and energy storage devices</li>
-<li>Metal oxides and metal sulfides</li>
-<li>Nanostructured materials</li>
-<li>Electrochemical characterization</li>
-<li>X-ray diffraction and scanning electron microscopy</li>
-</ul>
-
-<h2>Scientific Publications</h2>
-<p>Explore my scientific publications on Google Scholar.</p>
-<p><a href="https://scholar.google.com/scholar?q=moomen+marzouki">Google Scholar Profile</a></p>
-
-<h2>Researcher Profile</h2>
-<p><a href="https://orcid.org/">ORCID</a></p>
-
-<h2>Contact</h2>
-<p>For scientific collaboration and research opportunities.</p>
 </main>
-<footer>© 2026 Dr. Moomen Marzouki</footer>
+
+<footer>
+  <p>© 2026 Dr. Moomen Marzouki</p>
+  <p>Academic Website | Chemistry & Materials Science</p>
+</footer>
+
 </body>
 </html>
