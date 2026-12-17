@@ -249,5 +249,150 @@ toggle.addEventListener("click", function() {
     : "🌙 Dark Mode";
 });
 </script>
+  
+<style>
+.language-switch {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.language-switch button {
+  border: 1px solid #ffffff80;
+  background: transparent;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.language-switch button:hover,
+.language-switch button.active {
+  background: #2463a6;
+}
+</style>
+
+<script>
+const translations = {
+  en: {
+    nav: ["About", "Research", "Publications", "Profiles", "Contact"],
+    subtitle: "PhD in Chemistry | Materials Science",
+    tagline: "Nanomaterials and Energy Storage Research",
+    orcid: "ORCID Profile",
+    scholar: "Google Scholar",
+    about: "About Me",
+    aboutText: "Doctor in Chemistry, interested in materials science, nanomaterials and electrochemical energy storage. My research interests include the development and characterization of materials for supercapacitors and related energy-storage applications.",
+    interests: "Research Interests",
+    research: [
+      "Nanomaterials for energy storage applications",
+      "Supercapacitors and electrochemical energy storage",
+      "Transition metal oxides and sulfides",
+      "Ionic liquid electrolytes",
+      "Materials characterization: X-ray diffraction (XRD) and scanning electron microscopy (SEM)",
+      "Structure–property relationships"
+    ],
+    publications: "Selected Publications & Research",
+    publication1: "Pore Engineering in Carbon Monoliths",
+    description1: "Pore Engineering in Carbon Monoliths Through Soft Templating, In Situ Grown Graphene, and Post-Activation for CO2 Capture, H2 Storage, and Electrochemical Capacitor.",
+    publication2: "Supercapacitors Based on Co3O4 Nanomaterials",
+    description2: "Research on ionic liquid electrolytes and cobalt oxide-based nanomaterials for electrochemical energy storage applications.",
+    additional: "For additional publications, visit my Google Scholar profile.",
+    view: "View Google Scholar publications →",
+    profiles: "Academic Profiles",
+    researchProfile: "Research profile",
+    contact: "Scientific Collaboration",
+    contactText: "Open to scientific cooperation and research opportunities in nanomaterials, supercapacitors and electrochemical energy storage.",
+    contactNote: "For professional and research enquiries, please use the academic profiles above."
+  },
+  fr: {
+    nav: ["À propos", "Recherche", "Publications", "Profils", "Contact"],
+    subtitle: "Doctorat en chimie | Science des matériaux",
+    tagline: "Nanomatériaux et recherche sur le stockage de l'énergie",
+    orcid: "Profil ORCID",
+    scholar: "Google Scholar",
+    about: "À propos de moi",
+    aboutText: "Docteur en chimie, intéressé par la science des matériaux, les nanomatériaux et le stockage électrochimique de l'énergie. Mes recherches portent sur le développement et la caractérisation de matériaux pour les supercondensateurs et les applications connexes de stockage de l'énergie.",
+    interests: "Axes de recherche",
+    research: [
+      "Nanomatériaux pour les applications de stockage de l'énergie",
+      "Supercondensateurs et stockage électrochimique de l'énergie",
+      "Oxydes et sulfures de métaux de transition",
+      "Électrolytes à base de liquides ioniques",
+      "Caractérisation des matériaux : diffraction des rayons X (DRX) et microscopie électronique à balayage (MEB)",
+      "Relations structure-propriétés"
+    ],
+    publications: "Publications et recherches sélectionnées",
+    publication1: "Ingénierie des pores dans les monolithes de carbone",
+    description1: "Ingénierie des pores dans les monolithes de carbone par templating doux, graphène formé in situ et post-activation pour la capture du CO2, le stockage de H2 et les condensateurs électrochimiques.",
+    publication2: "Supercondensateurs à base de nanomatériaux Co3O4",
+    description2: "Recherche sur les électrolytes à base de liquides ioniques et les nanomatériaux à base d'oxyde de cobalt pour le stockage électrochimique de l'énergie.",
+    additional: "Pour consulter d'autres publications, visitez mon profil Google Scholar.",
+    view: "Voir les publications Google Scholar →",
+    profiles: "Profils académiques",
+    researchProfile: "Profil de recherche",
+    contact: "Collaboration scientifique",
+    contactText: "Ouvert aux collaborations scientifiques et aux opportunités de recherche dans les nanomatériaux, les supercondensateurs et le stockage électrochimique de l'énergie.",
+    contactNote: "Pour toute demande professionnelle ou scientifique, veuillez consulter les profils académiques ci-dessus."
+  }
+};
+
+const languageBox = document.createElement("div");
+languageBox.className = "language-switch";
+languageBox.innerHTML =
+  '<button type="button" data-lang="en">EN</button>' +
+  '<button type="button" data-lang="fr">FR</button>';
+
+document.querySelector(".nav").appendChild(languageBox);
+
+function setLanguage(lang) {
+  const t = translations[lang];
+
+  document.querySelectorAll(".navlinks a").forEach((el, i) => {
+    el.textContent = t.nav[i];
+  });
+
+  const set = (selector, value) => {
+    document.querySelector(selector).textContent = value;
+  };
+
+  set(".subtitle", t.subtitle);
+  set(".tagline", t.tagline);
+  set(".profile-links a:first-child", t.orcid);
+  set(".profile-links a:last-child", t.scholar);
+  set("#about h2", t.about);
+  set("#about p", t.aboutText);
+  set("#interests h2", t.interests);
+
+  document.querySelectorAll("#interests li").forEach((el, i) => {
+    el.textContent = t.research[i];
+  });
+
+  set("#publications h2", t.publications);
+  set("#publications .publication:nth-of-type(1) h3", t.publication1);
+  set("#publications .publication:nth-of-type(1) p", t.description1);
+  set("#publications .publication:nth-of-type(2) h3", t.publication2);
+  set("#publications .publication:nth-of-type(2) p", t.description2);
+  set("#publications .muted", t.additional);
+  set("#publications a", t.view);
+  set("#profiles h2", t.profiles);
+  set("#profiles .profile-card:nth-of-type(2) a", t.researchProfile);
+  set("#contact h2", t.contact);
+  set("#contact p:first-of-type", t.contactText);
+  set("#contact .muted", t.contactNote);
+
+  document.querySelectorAll(".language-switch button").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+
+  document.documentElement.lang = lang;
+}
+
+languageBox.querySelectorAll("button").forEach(button => {
+  button.addEventListener("click", () => {
+    setLanguage(button.dataset.lang);
+  });
+});
+
+setLanguage("en");
+</script>
+
 </body>
 </html>
