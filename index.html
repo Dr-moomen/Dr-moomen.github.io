@@ -358,6 +358,46 @@
   </div>
 </section>
 
+<section id="skills">
+  <h2>Scientific Equipment & Technical Skills</h2>
+
+  <div class="publication">
+    <h3>X-ray Diffraction (XRD)</h3>
+    <ul>
+      <li>Rietveld refinement</li>
+      <li>Le Bail refinement</li>
+      <li>Phase identification and quantitative phase analysis</li>
+      <li>Crystal structure analysis</li>
+    </ul>
+  </div>
+
+  <div class="publication">
+    <h3>Scanning Electron Microscopy (SEM)</h3>
+    <ul>
+      <li>Morphological characterization</li>
+      <li>Microstructural analysis</li>
+    </ul>
+  </div>
+
+  <div class="publication">
+    <h3>Energy Dispersive X-ray Spectroscopy (EDX)</h3>
+    <ul>
+      <li>Elemental composition analysis</li>
+      <li>EDX spectra interpretation</li>
+      <li>Elemental mapping</li>
+    </ul>
+  </div>
+
+  <div class="publication">
+    <h3>Scientific Equipment Management</h3>
+    <ul>
+      <li>Instrument operation and maintenance</li>
+      <li>Technical troubleshooting</li>
+      <li>Technical supervision and training</li>
+    </ul>
+  </div>
+</section>
+
     <section id="profiles">
       <h2>Academic Profiles</h2>
       <div class="profile-card">
@@ -480,6 +520,36 @@ projectDescriptions: [
   "Investigation of AMIM-TFSI and EMIM-TFSI ionic liquids for electrochemical energy storage.",
   "Correlation between crystal structure, morphology and electrochemical properties."
 ],
+    skills: "Scientific Equipment & Technical Skills",
+    skillTitles: [
+      "X-ray Diffraction (XRD)",
+      "Scanning Electron Microscopy (SEM)",
+      "Energy Dispersive X-ray Spectroscopy (EDX)",
+      "Scientific Equipment Management"
+    ],
+    skillItems: [
+      [
+        "Rietveld refinement",
+        "Le Bail refinement",
+        "Phase identification and quantitative phase analysis",
+        "Crystal structure analysis"
+      ],
+      [
+        "Morphological characterization",
+        "Microstructural analysis"
+      ],
+      [
+        "Elemental composition analysis",
+        "EDX spectra interpretation",
+        "Elemental mapping"
+      ],
+      [
+        "Instrument operation and maintenance",
+        "Technical troubleshooting",
+        "Technical supervision and training"
+      ]
+    ],
+
     publication1: "Pore Engineering in Carbon Monoliths",
     description1: "Pore Engineering in Carbon Monoliths Through Soft Templating, In Situ Grown Graphene, and Post-Activation for CO2 Capture, H2 Storage, and Electrochemical Capacitor.",
     publication2: "Supercapacitors Based on Co3O4 Nanomaterials",
@@ -526,6 +596,38 @@ projectDescriptions: [
   "Étude des liquides ioniques AMIM-TFSI et EMIM-TFSI pour le stockage électrochimique de l'énergie.",
   "Corrélation entre la structure cristalline, la morphologie et les propriétés électrochimiques."
 ],
+    skills: "Équipements scientifiques et compétences techniques",
+    skillTitles: [
+      "Diffraction des rayons X (DRX)",
+      "Microscopie électronique à balayage (MEB)",
+      "Spectroscopie à dispersion d'énergie des rayons X (EDX)",
+      "Gestion des équipements scientifiques"
+    ],
+    skillItems: [
+      [
+        "Affinement de Rietveld",
+        "Affinement de Le Bail",
+        "Identification des phases et analyse quantitative",
+        "Analyse de la structure cristalline"
+      ],
+      [
+        "Caractérisation morphologique",
+        "Analyse microstructurale"
+      ],
+      [
+        "Analyse de la composition élémentaire",
+        "Interprétation des spectres EDX",
+        "Cartographie élémentaire"
+      ],
+      [
+        "Utilisation et maintenance des instruments",
+        "Diagnostic et résolution des problèmes techniques",
+        "Supervision technique et formation"
+      ]
+    ],
+
+    
+
     publication1: "Ingénierie des pores dans les monolithes de carbone",
     description1: "Ingénierie des pores dans les monolithes de carbone par templating doux, graphène formé in situ et post-activation pour la capture du CO2, le stockage de H2 et les condensateurs électrochimiques.",
     publication2: "Supercondensateurs à base de nanomatériaux Co3O4",
@@ -578,6 +680,15 @@ set("#projects h2", t.projects);
 document.querySelectorAll("#projects .publication").forEach((el, i) => {
   el.querySelector("h3").textContent = t.projectTitles[i];
   el.querySelector("p").textContent = t.projectDescriptions[i];
+});
+  set("#skills h2", t.skills);
+
+document.querySelectorAll("#skills .publication").forEach((el, i) => {
+  el.querySelector("h3").textContent = t.skillTitles[i];
+
+  el.querySelectorAll("li").forEach((li, j) => {
+    li.textContent = t.skillItems[i][j];
+  });
 });
 
   set("#publications .publication:nth-of-type(1) h3", t.publication1);
