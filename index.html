@@ -488,6 +488,7 @@ toggle.addEventListener("click", function() {
 <script>
 const translations = {
   en: {
+    experience: "Professional Experience",
     nav: ["About", "Research", "Publications", "Projects", "Profiles", "Contact"],
     subtitle: "PhD in Chemistry | Materials Science",
     tagline: "Nanomaterials and Energy Storage Research",
@@ -563,7 +564,7 @@ projectDescriptions: [
     contactNote: "For professional and research enquiries, please use the academic profiles above."
   },
   fr: {
-    
+    experience: "Expérience professionnelle",
     nav: ["À propos", "Recherche", "Publications", "Projets", "Profils", "Contact"],
     subtitle: "Doctorat en chimie | Science des matériaux",
     tagline: "Nanomatériaux et recherche sur le stockage de l'énergie",
@@ -666,6 +667,8 @@ function setLanguage(lang) {
   set(".profile-links a:first-child", t.orcid);
   set(".profile-links a:last-child", t.scholar);
   set("#about h2", t.about);
+set("#experience h2", t.experience);
+
   set("#about p", t.aboutText);
   set("#interests h2", t.interests);
 
