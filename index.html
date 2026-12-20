@@ -349,7 +349,10 @@
            target="_blank" rel="noopener">
           Google Scholar
         </a>
-
+<a href="https://scholargps.com/scholars/68895717728883/moomen-marzouki"
+   target="_blank" rel="noopener">
+  ScholarGPS Profile
+</a>
       </div>
 
     </div>
@@ -849,7 +852,7 @@ document.querySelectorAll(".hero-actions a").forEach(link => {
   link.textContent = link.dataset[lang];
 });
   set(".profile-links a:first-child", t.orcid);
-  set(".profile-links a:last-child", t.scholar);
+  set(".profile-links a:nth-child(2)", t.scholar);
   set("#about h2", t.about);
 
 set("#experience h2", t.experience);
