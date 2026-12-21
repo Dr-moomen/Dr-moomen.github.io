@@ -156,26 +156,40 @@
 .publication a:hover {
   text-decoration: underline;
 }
-.publication-count {
+    .publication-count {
   display: flex;
   align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
   gap: 20px;
   background: #eef4ff;
-  padding: 16px 20px;
+  padding: 20px;
   margin: 20px 0;
-  border-radius: 10px;
+  border-radius: 12px;
   color: #17365d;
+  text-align: center;
+}
+
+.publication-count div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .publication-count strong {
-  font-size: 32px;
-  color: #2563eb;
+  font-size: 28px;
+  color: #2463a6;
 }
 
 .publication-count span {
-  font-weight: bold;
-  font-size: 16px;
-  }
+  font-size: 14px;
+}
+
+.publication-count p {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
     
 /* Professional Academic Hero Design */
 .hero {
@@ -377,15 +391,36 @@
         <li>Structure–property relationships</li>
       </ul>
     </section>
+<div class="publication-count">
+  <div>
+    <strong>192</strong>
+    <span>Total Citations</span>
+  </div>
 
+  <div>
+    <strong>9</strong>
+    <span>Scientific Publications</span>
+  </div>
+
+  <p class="muted">Last updated: December 21, 2026</p>
+</div>
     <section id="publications">
       
-<h2>Selected Publications & Research</h2>
-
 <div class="publication-count">
-  <strong>9</strong>
-  <span>Scientific Publications</span>
+  <div>
+    <strong>192</strong>
+    <span>Total Citations</span>
+  </div>
+
+  <div>
+    <strong>9</strong>
+    <span>Scientific Publications</span>
+  </div>
+
+  <p class="muted">Last updated: December 21, 2026</p>
 </div>
+
+<h2>Selected Publications & Research</h2>
 
 <div class="publication">
   <h3><a href="https://doi.org/10.3390/nano15120900" target="_blank" rel="noopener">Pore Engineering in Carbon Monoliths Through Soft Templating, In Situ Grown Graphene, and Post-Activation for CO2 Capture, H2 Storage, and Electrochemical Capacitor</a></h3>
