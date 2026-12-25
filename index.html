@@ -615,45 +615,175 @@
     <p>Understanding the influence of crystal structure and surface morphology on electrochemical properties.</p>
   </div>
 </section>
-<section id="skills">
-  <h2>Scientific Equipment & Technical Skills</h2>
+  
+<section id="skills" class="skills-section">
 
-  <div class="publication">
-    <h3>X-ray Diffraction (XRD)</h3>
-    <ul>
-      <li>Rietveld refinement</li>
-      <li>Le Bail refinement</li>
-      <li>Phase identification and quantitative phase analysis</li>
-      <li>Crystal structure analysis</li>
-    </ul>
-  </div>
+<style>
+.skills-section {
+  text-align: center;
+  padding: 30px 10px;
+}
 
-  <div class="publication">
-    <h3>Scanning Electron Microscopy (SEM)</h3>
-    <ul>
-      <li>Morphological characterization</li>
-      <li>Microstructural analysis</li>
-    </ul>
-  </div>
+.skills-circle {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  display: block;
+  margin: 25px auto;
+}
 
-  <div class="publication">
-    <h3>Energy Dispersive X-ray Spectroscopy (EDX)</h3>
-    <ul>
-      <li>Elemental composition analysis</li>
-      <li>EDX spectra interpretation</li>
-      <li>Elemental mapping</li>
-    </ul>
-  </div>
+.skills-circle .sector {
+  stroke: white;
+  stroke-width: 5;
+  transition: opacity 0.3s ease;
+}
 
-  <div class="publication">
-    <h3>Scientific Equipment Management</h3>
-    <ul>
-      <li>Instrument operation and maintenance</li>
-      <li>Technical troubleshooting</li>
-      <li>Technical supervision and training</li>
-    </ul>
-  </div>
+.skills-circle .sector:hover {
+  opacity: 0.85;
+}
+
+.skills-circle .sector-title {
+  font-size: 21px;
+  font-weight: bold;
+  fill: white;
+}
+
+.skills-circle .sector-text {
+  font-size: 15px;
+  fill: white;
+}
+
+.skills-circle .center-title {
+  fill: #10243a;
+  font-size: 20px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+.skills-circle .center-subtitle {
+  fill: #2463a6;
+  font-size: 14px;
+  text-anchor: middle;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .skills-circle .sector-title {
+    font-size: 22px;
+  }
+
+  .skills-circle .sector-text {
+    font-size: 17px;
+  }
+
+  .skills-circle .center-title {
+    font-size: 21px;
+  }
+}
+</style>
+
+<svg class="skills-circle"
+     viewBox="0 0 800 800"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Four equal scientific sectors -->
+
+  <path class="sector" fill="#10243a"
+        d="M400 400 L400 60 A340 340 0 0 0 60 400 Z"/>
+
+  <path class="sector" fill="#2463a6"
+        d="M400 400 L400 60 A340 340 0 0 1 740 400 Z"/>
+
+  <path class="sector" fill="#168aad"
+        d="M400 400 L740 400 A340 340 0 0 1 400 740 Z"/>
+
+  <path class="sector" fill="#315b83"
+        d="M400 400 L400 740 A340 340 0 0 1 60 400 Z"/>
+
+  <!-- XRD -->
+
+  <text x="250" y="170" text-anchor="middle"
+        class="sector-title">XRD</text>
+
+  <text x="250" y="205" text-anchor="middle"
+        class="sector-text">Rietveld refinement</text>
+  <text x="250" y="232" text-anchor="middle"
+        class="sector-text">Le Bail refinement</text>
+  <text x="250" y="259" text-anchor="middle"
+        class="sector-text">Phase identification</text>
+  <text x="250" y="286" text-anchor="middle"
+        class="sector-text">Crystal structure analysis</text>
+
+  <!-- SEM -->
+
+  <text x="550" y="170" text-anchor="middle"
+        class="sector-title">SEM</text>
+
+  <text x="550" y="210" text-anchor="middle"
+        class="sector-text">Morphological</text>
+  <text x="550" y="237" text-anchor="middle"
+        class="sector-text">characterization</text>
+  <text x="550" y="270" text-anchor="middle"
+        class="sector-text">Microstructural</text>
+  <text x="550" y="297" text-anchor="middle"
+        class="sector-text">analysis</text>
+
+  <!-- EDX -->
+
+  <text x="550" y="520" text-anchor="middle"
+        class="sector-title">EDX</text>
+
+  <text x="550" y="555" text-anchor="middle"
+        class="sector-text">Elemental composition</text>
+  <text x="550" y="582" text-anchor="middle"
+        class="sector-text">EDX spectra interpretation</text>
+  <text x="550" y="609" text-anchor="middle"
+        class="sector-text">Elemental mapping</text>
+
+  <!-- Technical Expertise -->
+
+  <text x="250" y="510" text-anchor="middle"
+        class="sector-title">Technical Expertise</text>
+
+  <text x="250" y="545" text-anchor="middle"
+        class="sector-text">Instrument operation</text>
+  <text x="250" y="572" text-anchor="middle"
+        class="sector-text">and maintenance</text>
+  <text x="250" y="605" text-anchor="middle"
+        class="sector-text">Technical troubleshooting</text>
+  <text x="250" y="638" text-anchor="middle"
+        class="sector-text">Supervision and training</text>
+
+  <!-- Central circle -->
+
+  <circle cx="400" cy="400" r="120"
+          fill="#ffffff"
+          stroke="#2463a6"
+          stroke-width="7"/>
+
+  <text x="400" y="365" class="center-title">
+    SCIENTIFIC
+  </text>
+
+  <text x="400" y="392" class="center-title">
+    EQUIPMENT
+  </text>
+
+  <text x="400" y="419" class="center-title">
+    &amp; TECHNICAL
+  </text>
+
+  <text x="400" y="446" class="center-title">
+    SKILLS
+  </text>
+
+  <text x="400" y="474" class="center-subtitle">
+    Research Expertise
+  </text>
+
+</svg>
 </section>
+
 
     <section id="profiles">
       <h2>Academic Profiles</h2>
