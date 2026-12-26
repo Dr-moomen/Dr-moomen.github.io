@@ -1092,6 +1092,8 @@ function setLanguage(lang) {
   set(".tagline", t.tagline);
   document.querySelector(".hero-intro").textContent =
   document.querySelector(".hero-intro").dataset[lang];
+  document.querySelector("#featured-research .section-intro").textContent =
+document.querySelector("#featured-research .section-intro").dataset[lang];
 
 document.querySelectorAll(".hero-actions a").forEach(link => {
   link.textContent = link.dataset[lang];
