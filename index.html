@@ -592,28 +592,58 @@
   </div>
   
 </section>
-  <section id="research-highlights">
-  <h2>Research Highlights</h2>
+
+<section id="research-highlights">
+
+  <h2 data-en="Research Highlights"
+      data-fr="Points forts de la recherche">
+    Research Highlights
+  </h2>
 
   <div class="publication">
-    <h3>Advanced Nanomaterials</h3>
-    <p>Research on nanostructured metal oxides and sulfides for advanced energy storage applications.</p>
+    <h3 data-en="Advanced Nanomaterials"
+        data-fr="Nanomatériaux avancés">
+      Advanced Nanomaterials
+    </h3>
+    <p data-en="Research on nanostructured metal oxides and sulfides for advanced energy storage applications."
+       data-fr="Recherche sur les oxydes et sulfures métalliques nanostructurés pour des applications avancées de stockage de l'énergie.">
+      Research on nanostructured metal oxides and sulfides for advanced energy storage applications.
+    </p>
   </div>
 
   <div class="publication">
-    <h3>High-Performance Supercapacitors</h3>
-    <p>Development and electrochemical evaluation of innovative electrode materials for supercapacitor applications.</p>
+    <h3 data-en="High-Performance Supercapacitors"
+        data-fr="Supercondensateurs haute performance">
+      High-Performance Supercapacitors
+    </h3>
+    <p data-en="Development and electrochemical evaluation of innovative electrode materials for supercapacitor applications."
+       data-fr="Développement et évaluation électrochimique de matériaux d'électrode innovants pour les applications des supercondensateurs.">
+      Development and electrochemical evaluation of innovative electrode materials for supercapacitor applications.
+    </p>
   </div>
 
   <div class="publication">
-    <h3>Ionic Liquid-Based Electrolytes</h3>
-    <p>Exploration of AMIM-TFSI and EMIM-TFSI ionic liquids for electrochemical energy storage applications.</p>
+    <h3 data-en="Ionic Liquid-Based Electrolytes"
+        data-fr="Électrolytes à base de liquides ioniques">
+      Ionic Liquid-Based Electrolytes
+    </h3>
+    <p data-en="Exploration of AMIM-TFSI and EMIM-TFSI ionic liquids for electrochemical energy storage applications."
+       data-fr="Étude des liquides ioniques AMIM-TFSI et EMIM-TFSI pour des applications de stockage électrochimique de l'énergie.">
+      Exploration of AMIM-TFSI and EMIM-TFSI ionic liquids for electrochemical energy storage applications.
+    </p>
   </div>
 
   <div class="publication">
-    <h3>Structure–Performance Correlations</h3>
-    <p>Understanding the influence of crystal structure and surface morphology on electrochemical properties.</p>
+    <h3 data-en="Structure–Performance Correlations"
+        data-fr="Corrélations structure–performance">
+      Structure–Performance Correlations
+    </h3>
+    <p data-en="Understanding the influence of crystal structure and surface morphology on electrochemical properties."
+       data-fr="Compréhension de l'influence de la structure cristalline et de la morphologie de surface sur les propriétés électrochimiques.">
+      Understanding the influence of crystal structure and surface morphology on electrochemical properties.
+    </p>
   </div>
+
 </section>
   
 
@@ -1079,6 +1109,9 @@ document.querySelector(".nav").appendChild(languageBox);
 
 function setLanguage(lang) {
   const t = translations[lang];
+  document.querySelectorAll("#research-highlights [data-en]").forEach(el => {
+  el.textContent = el.dataset[lang];
+});
 
   document.querySelectorAll(".navlinks a").forEach((el, i) => {
     el.textContent = t.nav[i];
